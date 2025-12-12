@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f5f7f6;
+}
+
+h2 {
+  margin-top: 40px;
+}
+
+video {
+  margin-top: 20px;
+  border: 2px solid #0a7d5a;
+  border-radius: 8px;
+  width: 320px;
+  height: 240px;
+  background: #000;
+}
+
+button {
+  margin: 15px 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.start {
+  background-color: #0a7d5a;
+  color: white;
+}
+
+.verify {
+  background-color: #1f4fd8;
+  color: white;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
